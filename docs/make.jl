@@ -22,6 +22,7 @@ open(dirname(@__FILE__) * "/src/index.md", "w") do io
         """
 ```@meta
 CurrentModule = BorrowChecker
+EditURL = "../../README.md"
 ```
 
 """,
@@ -36,10 +37,10 @@ makedocs(;
     sitename="BorrowChecker.jl",
     format=Documenter.HTML(;
         prettyurls=get(ENV, "CI", "false") == "true",
-        canonical="https://ai.damtp.cam.ac.uk/borrowcheckerjl",
+        canonical="https://ai.damtp.cam.ac.uk/borrowcheckerjl/stable",
         edit_link="main",
         assets=String[],
-        repolink="https://github.com/mcranmer/BorrowChecker.jl",
+        repolink="https://github.com/MilesCranmer/BorrowChecker.jl",
     ),
     pages=["Home" => "index.md", "`@safe`" => "auto.md", "API Reference" => "api.md"],
     warnonly=[:missing_docs],  # Allow missing docstrings
